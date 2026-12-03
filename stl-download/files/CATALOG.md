@@ -1,4 +1,4 @@
-# STL Model Catalog (01–15)
+# STL Model Catalog (01–18)
 
 | ID | Name | Assembly | Parts |
 |----|------|----------|-------|
@@ -17,9 +17,15 @@
 | 13 | `13-cube-lens-spine` | `assembly.stl` | 31 |
 | 14 | `14-glasscube-ring-machine` | `assembly.stl` | 48 |
 | 15 | `15-pavilion-cityscope-frame` | `assembly.stl` | 3 |
+| 16 | `16-empty-room` | `assembly.stl` | 14 |
+| 17 | `17-standing-person` | `assembly.stl` | 18 |
+| 18 | `18-room-with-person` | `assembly.stl` | 2 |
 
-## Pavilion 15
-- `assembly-round-cityscope.stl` / `assembly-square-cityscope.stl`
+
+## New
+- `16-empty-room` empty shell ~4000×3500×2700 clear
+- `17-standing-person` ~1860 mm scale figure
+- `18-room-with-person` combined scene
 
 ## Downloads
 GitHub raw: `https://github.com/cassini123/personalweb/raw/cursor/stl-download-page-25de/stl-download/files/`
