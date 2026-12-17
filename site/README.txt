@@ -1,0 +1,1 @@
+Open index.html in a browser. No installation or external dependencies. Keep assets/ next to index.html. Deploy this folder as a static website (for example via GitHub Pages or Netlify). Research tags indicate interests, not affiliations. Original PDF boards are included. No contact address was supplied; add one to the About section before publishing if desired.
